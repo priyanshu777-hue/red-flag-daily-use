@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-sunday-reset","theme":"blush","kicker":"SUNDAY RESET","headline":"Sunday reset,\n*host* edition","cards":[{"t":"Wash 14 towels","sub":"For a 2-guest booking"},{"t":"Find the missing spoon","sub":"Still missing"},{"t":"Reply \"yes, wifi works\"","sub":"For the fourth time"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-location-bhejo","theme":"dark","kicker":"GINTI KARO","headline":"Is hafte kitni baar\n*location* bheji?","body":"Pin bhi bheja, landmark bhi bataya.\nBas number reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-next-checkin","theme":"blush","kicker":"BELLA","headline":"Next guest at 2 PM?\n*Bella* has it.","cards":[{"t":"Check-in details","sub":"Bella sends them"},{"t":"\"Where do I park?\"","sub":"Bella replies in about 3 seconds"}],"body":"Your AI co-host on WhatsApp,\n24/7, 0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
