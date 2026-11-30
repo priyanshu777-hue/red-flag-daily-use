@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-7am-texts","theme":"blush","kicker":"MONDAY MORNING","headline":"Guest texts at\n*7 AM*","cards":[{"t":"\"Hi\"","sub":"7:01 AM"},{"t":"\"Small question\"","sub":"7:02 AM"},{"t":"\"Are you awake?\"","sub":"7:03 AM"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-kya-bhoolte","theme":"dark","kicker":"EK WORD MEIN","headline":"Guest sabse zyada\nkya *bhool* jaate hain?","body":"Charger? Chashma? Chappal?\nEk word mein reply karo.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-no-double","theme":"blush","kicker":"BELLA","headline":"Same dates,\n*two* bookings?","cards":[{"t":"New booking comes in","sub":"Bella blocks the calendar"},{"t":"Same dates, second guest","sub":"No double-bookings"}],"body":"Your AI co-host on WhatsApp.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
