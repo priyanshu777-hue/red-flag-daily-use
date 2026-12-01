@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-december-host","theme":"blush","kicker":"DECEMBER MODE","headline":"December,\nas a *host*","cards":[{"t":"Every weekend: booked","sub":"Every guest: \"can we add 2 more?\""},{"t":"The geyser: on overtime","sub":"Please don't give up now"},{"t":"Your own plans: \"next year\"","sub":"Same as last year"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-extra-mattress","theme":"dark","kicker":"GINTI KARO","headline":"Kitno ne maanga\n*extra gadda*?","body":"\"Bas ek aur aa raha hai.\"\nNumber reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-support","theme":"blush","kicker":"BELLA","headline":"Booking issue\nat *11 PM*?","cards":[{"t":"Bella talks to support","sub":"So you don't wait on hold"},{"t":"Guests still get replies","sub":"In about 3 seconds, 24/7"}],"body":"Your AI co-host on WhatsApp.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]

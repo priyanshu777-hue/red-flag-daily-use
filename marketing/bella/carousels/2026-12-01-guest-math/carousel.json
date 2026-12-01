@@ -1,0 +1,10 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"EVERY HOST KNOWS","headline":"Guest *math*","body":"The numbers guests say.\nAnd the real ones.","swipe":true},
+ {"name":"02-five-min","kicker":"#1","headline":"\"5 minutes *away*\"","chat":[{"who":"g","text":"Almost there, 5 minutes away!"},{"who":"me","text":"Great, I'm at the gate"}],"reveal":{"label":"REAL NUMBER","text":"They arrived in *55 minutes*."},"swipe":true},
+ {"name":"03-two-people","theme":"dark","kicker":"#2","headline":"\"We're *2* people\"","chat":[{"who":"g","text":"Booking for 2 people"},{"who":"me","text":"Perfect, room is ready"}],"reveal":{"label":"REAL NUMBER","text":"*4 people.* Plus a cousin."},"swipe":true},
+ {"name":"04-one-night","kicker":"#3","headline":"\"Just *one* night\"","chat":[{"who":"g","text":"Only one night, we're passing through"},{"who":"me","text":"Sure, checkout is 11 AM"}],"reveal":{"label":"REAL NUMBER","text":"They extended. *Twice.*"},"swipe":true},
+ {"name":"05-ten-min","theme":"dark","kicker":"#4","headline":"\"*10* more minutes\"","chat":[{"who":"g","text":"Can we check out 10 minutes late?"},{"who":"me","text":"No problem"}],"reveal":{"label":"REAL NUMBER","text":"They left at *2 PM*."},"swipe":true},
+ {"name":"06-small-party","kicker":"#5","headline":"\"A *small* party\"","chat":[{"who":"g","text":"Just 5 friends, very quiet"},{"who":"me","text":"Okay, music off by 10 PM"}],"reveal":{"label":"REAL NUMBER","text":"The neighbours counted *30*."},"swipe":true},
+ {"name":"07-budget","theme":"dark","kicker":"#6","headline":"\"Budget is *flexible*\"","chat":[{"who":"g","text":"We're flexible on budget"},{"who":"me","text":"Great, here's the rate"}],"reveal":{"label":"REAL NUMBER","text":"They asked for *40% off*."},"swipe":true},
+ {"name":"08-bella","theme":"dark","kicker":"MEET BELLA","headline":"Guest math is hard.\n*Bella* keeps up.","body":"Your AI co-host on WhatsApp.\nReplies in about 3 seconds, 24/7.\n50+ languages, Hinglish too.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}
