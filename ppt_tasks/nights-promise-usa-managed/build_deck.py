@@ -30,7 +30,7 @@ LOGO = str(ROOT / "logobg.png")
 
 DISPLAY, SANS = "Bricolage Grotesque", "Inter"
 W, H, M = 13.333, 7.5, 0.75
-TOTAL = 19
+TOTAL = 20
 ILLUS = "Illustrative. Your rate, market and costs will change this."
 
 DARK = {"bg": "#090C1C", "card": "#151A33", "ink": "#FFFFFF", "body": "#C5C9DA", "muted": "#8A90AA", "hair": "#2A3152"}
@@ -203,8 +203,36 @@ def build():
            "Say on the call: Open with nights. Then walk the card: what Outpost is, why we launched it, and why booked nights are the "
            "only thing that makes revenue.")
 
+    # 0 — Brand statement (aurora) -------------------------------------------------------------------------
+    s = d.slide(bg="aurora3", chrome=False, transition=("fade", True), notes=PRE)
+    gradient_mask_image(s, 0, 0, 8.2, H, bg_color=DARK["bg"], direction="right", alpha_start=85,
+                        alpha_end=0).name = "static-mask"
+    d.logo(s, M - 0.05, 0.6, 0.95)
+    eb(s, M, 1.85, "Introducing Red Flag Outpost", color="amber")
+    H1(s, M, 2.2, 7.4, 2.4, "Built to take your rentals to scale.", size=60, leading=0.95)
+    T(s, M, 4.55, 6.6, 1.2, "One host for every home you own. Red Flag Outpost prices, books, cleans and cares for each "
+      "property on Red Flag’s account — so adding a second home, or a third, never adds to your workload.", size=14,
+      color="white", leading=1.45)
+    for i, (big, small) in enumerate((("1 fee", "up to 3 homes"), ("8%", "for life"), ("18", "nights a month, in writing"))):
+        x = M + i * 2.3
+        d.rule(s, x, 5.95, 2.0, "hair")
+        H1(s, x, 6.05, 2.1, 0.5, big, size=26, color="amber" if i == 2 else "white", spacing=-50)
+        T(s, x, 6.55, 2.1, 0.3, small, size=9.5, color="body")
+    homes = [("Home 1", "Live · hosted by Red Flag"), ("Home 2", "Live · hosted by Red Flag"),
+             ("Home 3", "Live · hosted by Red Flag")]
+    for i, (k, v) in enumerate(homes):                                     # stacked cards: your portfolio, scaling
+        x, y = 8.2 + i * 0.4, 1.25 + i * 1.55
+        d.card(s, x, y, 3.85, 1.3, fill="#FFFFFF", radius=0.12)
+        d.picture(s, LOGO, x + 0.25, y + 0.28, w=0.72, h=0.72, name="static-art")
+        T(s, x + 1.15, y + 0.3, 2.5, 0.35, f"Red Flag × {k}", size=13, color="#0B1020", bold=True)
+        d.dot(s, x + 1.15, y + 0.77, 0.13, "green")
+        T(s, x + 1.38, y + 0.7, 2.4, 0.3, v, size=9.5, color="#41465A")
+    d.pill(s, 9.0, 5.95, 3.05, 0.42, "coral", "+ add your next home", size=10)
+
     # 1 — Cover ------------------------------------------------------------------------------------
-    s = d.slide(bg="aurora", chrome=False, transition=("fade", True), notes=PRE)
+    s = d.slide(bg="aurora", chrome=False,
+                notes="Say on the call: Open with nights. Then walk the card: what Outpost is, why we launched it, and "
+                      "why booked nights are the only thing that makes revenue.")
     d.logo(s, M - 0.05, 0.6, 0.95)
     eb(s, M, 1.85, "Red Flag Outpost  ·  The Nights Promise", color="amber")
     H1(s, M, 2.15, 7.3, 2.9, "We’ll put 18 nights a month on your calendar.", size=52, leading=0.95)
