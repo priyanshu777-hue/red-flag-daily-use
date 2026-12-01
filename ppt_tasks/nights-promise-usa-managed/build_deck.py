@@ -200,7 +200,7 @@ def build():
            "Language rules: never say franchise, franchisee, territory, royalty or license. Red Flag is OUR guest brand: "
            "we host the property on Red Flag’s own account and run the stay. The owner never uses, licenses or operates "
            "the Red Flag brand. The owner pays an onboarding fee and a management fee — nothing else.\n\n"
-           "Say on the call: Open with nights. Then point to the card: what Outpost is, and why booked nights are the "
+           "Say on the call: Open with nights. Then walk the card: what Outpost is, why we launched it, and why booked nights are the "
            "only thing that makes revenue.")
 
     # 1 — Cover ------------------------------------------------------------------------------------
@@ -212,23 +212,28 @@ def build():
       color="white", leading=1.3)
     d.pill(s, M, 6.0, 6.4, 0.5, "#FFFFFF", "From $2.16 a night with three properties  ·  Refunded automatically if we miss",
            color="#0B1020", size=10)
-    ox, oy, ow, oh = 8.25, 0.95, 4.35, 5.55                              # what Outpost is, and why it matters
+    ox, oy, ow, oh = 8.25, 0.7, 4.35, 6.1                               # what Outpost is, why we launched it, why it's needed
     d.card(s, ox, oy, ow, oh, fill="#FFFFFF", radius=0.05)
-    T(s, ox + 0.35, oy + 0.32, ow - 0.7, 0.25, "WHAT IS RED FLAG OUTPOST?", size=8.5, color="#FF5C4D", bold=True, spacing=200)
-    T(s, ox + 0.35, oy + 0.62, ow - 0.7, 1.4, "Red Flag Outpost is our full-service hosting programme. We list your home "
-      "on Red Flag’s account, price it every day, run every guest and every clean — and put your nights in writing.",
-      size=11, color="#0B1020", leading=1.4)
-    d.rule(s, ox + 0.35, oy + 2.1, ow - 0.7, "#ECEAE4")
-    T(s, ox + 0.35, oy + 2.28, ow - 0.7, 0.25, "WHY IT MATTERS FOR REVENUE", size=8.5, color="#FF5C4D", bold=True,
-      spacing=200)
+    lab = lambda y, t: T(s, ox + 0.35, y, ow - 0.7, 0.25, t, size=8, color="#FF5C4D", bold=True, spacing=200)
+    lab(oy + 0.3, "WHAT IS RED FLAG OUTPOST?")
+    T(s, ox + 0.35, oy + 0.56, ow - 0.7, 1.0, "Our full-service hosting programme. We list your home on Red Flag’s account, "
+      "price it every day, run every guest and every clean — and put your nights in writing.", size=10, color="#0B1020",
+      leading=1.35)
+    d.rule(s, ox + 0.35, oy + 1.5, ow - 0.7, "#ECEAE4")
+    lab(oy + 1.65, "WHY WE LAUNCHED IT")
+    T(s, ox + 0.35, oy + 1.91, ow - 0.7, 1.0, "Rentals rarely sit empty because of the home — it’s because nobody works "
+      "the calendar every day. We built Outpost to do that work, and put it in writing.",
+      size=10, color="#0B1020", leading=1.35)
+    d.rule(s, ox + 0.35, oy + 2.95, ow - 0.7, "#ECEAE4")
+    lab(oy + 3.1, "WHY IT’S NEEDED")
     why = [("$0", "is what an empty night earns. Only booked nights make revenue."),
            ("12–15", "nights a month is where most short-term rentals sit."),
-           ("18", "nights a month is what Red Flag Outpost puts in writing — at a floor rate you agree.")]
-    for i, (big, txt) in enumerate(why):
-        y = oy + 2.62 + i * 0.8
-        H1(s, ox + 0.35, y, 1.25, 0.6, big, size=26, color="#FF5C4D" if i == 2 else "#0B1020", spacing=-100)
-        T(s, ox + 1.6, y + 0.06, ow - 1.95, 0.7, txt, size=10, color="#41465A", leading=1.3)
-    T(s, ox + 0.35, oy + oh - 0.33, ow - 0.7, 0.25, "We promise nights, not income.", size=8.5, color="#7D8296")
+           ("18", "nights a month, in writing, at a floor rate you agree.")]
+    for k, (big, txt) in enumerate(why):
+        y = oy + 3.42 + k * 0.68
+        H1(s, ox + 0.35, y, 1.25, 0.55, big, size=24, color="#FF5C4D" if k == 2 else "#0B1020", spacing=-100)
+        T(s, ox + 1.6, y + 0.05, ow - 1.95, 0.6, txt, size=9.5, color="#41465A", leading=1.3)
+    T(s, ox + 0.35, oy + oh - 0.33, ow - 0.7, 0.25, "We promise nights, not income.", size=8, color="#7D8296")
 
     # 2 — The problem (light) ----------------------------------------------------------------------------
     s = d.slide(dark=False)
