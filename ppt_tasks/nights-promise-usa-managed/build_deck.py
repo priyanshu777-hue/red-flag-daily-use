@@ -203,31 +203,35 @@ def build():
            "Say on the call: Open with nights. Then walk the card: what Outpost is, why we launched it, and why booked nights are the "
            "only thing that makes revenue.")
 
-    # 0 — Brand statement (aurora) -------------------------------------------------------------------------
+    # 0 — Money on the table (aurora) ----------------------------------------------------------------------
     s = d.slide(bg="aurora3", chrome=False, transition=("fade", True), notes=PRE)
-    gradient_mask_image(s, 0, 0, 8.2, H, bg_color=DARK["bg"], direction="right", alpha_start=85,
+    gradient_mask_image(s, 0, 0, 8.2, H, bg_color=DARK["bg"], direction="right", alpha_start=88,
                         alpha_end=0).name = "static-mask"
     d.logo(s, M - 0.05, 0.6, 0.95)
-    eb(s, M, 1.85, "Introducing Red Flag Outpost", color="amber")
-    H1(s, M, 2.2, 7.4, 2.4, "Built to take your rentals to scale.", size=60, leading=0.95)
-    T(s, M, 4.55, 6.6, 1.2, "One host for every home you own. Red Flag Outpost prices, books, cleans and cares for each "
-      "property on Red Flag’s account — so adding a second home, or a third, never adds to your workload.", size=14,
-      color="white", leading=1.45)
-    for i, (big, small) in enumerate((("1 fee", "up to 3 homes"), ("8%", "for life"), ("18", "nights a month, in writing"))):
-        x = M + i * 2.3
-        d.rule(s, x, 5.95, 2.0, "hair")
-        H1(s, x, 6.05, 2.1, 0.5, big, size=26, color="amber" if i == 2 else "white", spacing=-50)
-        T(s, x, 6.55, 2.1, 0.3, small, size=9.5, color="body")
-    homes = [("Home 1", "Live · hosted by Red Flag"), ("Home 2", "Live · hosted by Red Flag"),
-             ("Home 3", "Live · hosted by Red Flag")]
-    for i, (k, v) in enumerate(homes):                                     # stacked cards: your portfolio, scaling
-        x, y = 8.2 + i * 0.4, 1.25 + i * 1.55
-        d.card(s, x, y, 3.85, 1.3, fill="#FFFFFF", radius=0.12)
-        d.picture(s, LOGO, x + 0.25, y + 0.28, w=0.72, h=0.72, name="static-art")
-        T(s, x + 1.15, y + 0.3, 2.5, 0.35, f"Red Flag × {k}", size=13, color="#0B1020", bold=True)
-        d.dot(s, x + 1.15, y + 0.77, 0.13, "green")
-        T(s, x + 1.38, y + 0.7, 2.4, 0.3, v, size=9.5, color="#41465A")
-    d.pill(s, 9.0, 5.95, 3.05, 0.42, "coral", "+ add your next home", size=10)
+    eb(s, M, 1.85, "Red Flag Outpost", color="amber")
+    H1(s, M, 2.15, 7.1, 1.6, "You’re leaving money\non the table.", size=48, leading=0.95)
+    H1(s, M, 3.65, 7.1, 0.8, "Every night.", size=48, color="coral")
+    T(s, M, 4.6, 6.7, 1.2, "Most rentals sit booked 12–15 nights a month. Every other night earns $0 — and that night "
+      "never comes back. Red Flag Outpost goes after every one of them.", size=14, color="white", leading=1.45)
+    d.pill(s, M, 5.95, 5.2, 0.5, "coral", "We put 18 nights a month in writing. Stop leaving them empty.", size=11)
+    cx, cy, cw, ch = 8.05, 0.95, 4.55, 5.6                                 # do-the-maths card, owner fills in the rate
+    d.card(s, cx, cy, cw, ch, fill="#FFFFFF", radius=0.05)
+    T(s, cx + 0.4, cy + 0.35, cw - 0.8, 0.25, "DO THE MATHS", size=8.5, color="#FF5C4D", bold=True, spacing=200)
+    H1(s, cx + 0.4, cy + 0.62, cw - 0.8, 0.5, "What you lose, every month", size=20, color="#0B1020", spacing=0)
+    rows = [("15–18", "empty nights a month", "#0B1020"), ("×", "", "#7D8296"), ("$ ______", "your nightly rate", "#0B1020"),
+            ("=", "", "#7D8296"), ("$ ______", "left on the table. Every month.", "#FF5C4D")]
+    y = cy + 1.35
+    for big, small, c in rows:
+        if small:
+            H1(s, cx + 0.4, y, 2.2, 0.6, big, size=30, color=c, spacing=-100)
+            T(s, cx + 2.45, y + 0.12, cw - 2.85, 0.5, small, size=10.5, color="#41465A", leading=1.25)
+            y += 0.78
+        else:
+            T(s, cx + 0.45, y - 0.1, 0.6, 0.35, big, size=16, color=c, bold=True)
+            y += 0.32
+    d.rule(s, cx + 0.4, cy + ch - 0.75, cw - 0.8, "#ECEAE4")
+    T(s, cx + 0.4, cy + ch - 0.6, cw - 0.8, 0.45, "Every month you wait is another month of empty nights. "
+      "We promise nights, not income.", size=8.5, color="#7D8296", leading=1.3)
 
     # 1 — Cover ------------------------------------------------------------------------------------
     s = d.slide(bg="aurora", chrome=False,
