@@ -1,4 +1,4 @@
-"""Build The Nights Promise · United States owner deck — Red Flag Managed.
+"""Build The Nights Promise · United States owner deck — Red Flag Outpost.
 
 US product-brand look: Bricolage Grotesque + Inter, aurora gradients, bento tiles and native, editable UI mockups
 (calendar, promise card, payout receipt, refund notice, listing card). Build Mode, pptx-designer public API.
@@ -137,7 +137,7 @@ class Deck:
             rect(s, 0, 0, W, H, self.pal["bg"], C=self.C).name = "static-bg"
         if chrome:
             self.logo(s, W - M - 0.5, 0.3, 0.5)
-            for shp in (self.T(s, M, 0.48, 5, 0.25, "Red Flag Managed  ·  The Nights Promise", size=8, color="muted",
+            for shp in (self.T(s, M, 0.48, 5, 0.25, "Red Flag Outpost  ·  The Nights Promise", size=8, color="muted",
                                bold=True),
                         self.T(s, W - M - 1.5, H - 0.48, 1.5, 0.25, f"{n:02d}", size=8, color="muted", bold=True,
                                align="right")):
@@ -206,7 +206,7 @@ def build():
     # 1 — Cover ------------------------------------------------------------------------------------
     s = d.slide(bg="aurora", chrome=False, transition=("fade", True), notes=PRE)
     d.logo(s, M - 0.05, 0.6, 0.95)
-    eb(s, M, 1.85, "Red Flag Managed  ·  The Nights Promise", color="amber")
+    eb(s, M, 1.85, "Red Flag Outpost  ·  The Nights Promise", color="amber")
     H1(s, M, 2.15, 7.3, 2.9, "We’ll put 18 nights a month on your calendar.", size=52, leading=0.95)
     T(s, M, 4.95, 6.6, 0.8, "In writing. Or your onboarding fee comes back — automatically.", size=18,
       color="white", leading=1.3)
@@ -214,8 +214,8 @@ def build():
            color="#0B1020", size=10)
     ox, oy, ow, oh = 8.25, 0.95, 4.35, 5.55                              # what Outpost is, and why it matters
     d.card(s, ox, oy, ow, oh, fill="#FFFFFF", radius=0.05)
-    T(s, ox + 0.35, oy + 0.32, ow - 0.7, 0.25, "WHAT IS OUTPOST?", size=8.5, color="#FF5C4D", bold=True, spacing=200)
-    T(s, ox + 0.35, oy + 0.62, ow - 0.7, 1.4, "Outpost is Red Flag’s full-service hosting programme. We list your home "
+    T(s, ox + 0.35, oy + 0.32, ow - 0.7, 0.25, "WHAT IS RED FLAG OUTPOST?", size=8.5, color="#FF5C4D", bold=True, spacing=200)
+    T(s, ox + 0.35, oy + 0.62, ow - 0.7, 1.4, "Red Flag Outpost is our full-service hosting programme. We list your home "
       "on Red Flag’s account, price it every day, run every guest and every clean — and put your nights in writing.",
       size=11, color="#0B1020", leading=1.4)
     d.rule(s, ox + 0.35, oy + 2.1, ow - 0.7, "#ECEAE4")
@@ -223,7 +223,7 @@ def build():
       spacing=200)
     why = [("$0", "is what an empty night earns. Only booked nights make revenue."),
            ("12–15", "nights a month is where most short-term rentals sit."),
-           ("18", "nights a month is what Outpost puts in writing — at a floor rate you agree.")]
+           ("18", "nights a month is what Red Flag Outpost puts in writing — at a floor rate you agree.")]
     for i, (big, txt) in enumerate(why):
         y = oy + 2.62 + i * 0.8
         H1(s, ox + 0.35, y, 1.25, 0.6, big, size=26, color="#FF5C4D" if i == 2 else "#0B1020", spacing=-100)
@@ -269,7 +269,7 @@ def build():
         T(s, cx + 0.4, y + 0.13, 2.4, 0.3, k, size=10, color="#7D8296")
         T(s, cx + 2.4, y + 0.13, cw - 2.8, 0.3, v, size=10, color="#0B1020", bold=True, align="right")
     d.rule(s, cx + 0.4, cy + ch - 0.95, 2.2, "#0B1020", 0.01)
-    T(s, cx + 0.4, cy + ch - 0.82, 2.4, 0.25, "Red Flag Managed", size=8.5, color="#7D8296")
+    T(s, cx + 0.4, cy + ch - 0.82, 2.4, 0.25, "Red Flag Outpost", size=8.5, color="#7D8296")
     sx, sy, sd = cx + cw - 1.35, cy + ch - 1.05, 0.85
     oval(s, sx, sy, sd, sd, ACC["coral"], C=d.C)
     T(s, sx, sy + 0.25, sd, 0.2, "IN", size=7.5, color="white", bold=True, align="center", spacing=100)
@@ -397,7 +397,7 @@ def build():
     T(s, px, py + 1.35, pw, 0.3, "Month six", size=10, color="body", align="center")
     n1 = d.card(s, px + 0.3, py + 2.0, pw - 0.6, 1.25, fill="#FFFFFF", radius=0.12)
     d.dot(s, px + 0.5, py + 2.2, 0.34, "coral")
-    T(s, px + 0.95, py + 2.2, 2.2, 0.25, "Red Flag Managed", size=8.5, color="#7D8296", bold=True)
+    T(s, px + 0.95, py + 2.2, 2.2, 0.25, "Red Flag Outpost", size=8.5, color="#7D8296", bold=True)
     T(s, px + 0.95, py + 2.45, 2.3, 0.3, "Refund sent: $233", size=12, color="#0B1020", bold=True)
     T(s, px + 0.5, py + 2.8, pw - 1.0, 0.4, "1 of 3 properties fell short. No claim needed.", size=8.5, color="#41465A")
     d.card(s, px + 0.3, py + 3.45, pw - 0.6, 0.9, glass=True, radius=0.14)
@@ -545,7 +545,7 @@ def build():
     gradient_mask_image(s, 0, 0, W, H, bg_color=DARK["bg"], direction="right", alpha_start=75,
                         alpha_end=10).name = "static-mask"
     d.logo(s, M - 0.05, 0.6, 0.95)
-    eb(s, M, 1.85, "Red Flag Managed", color="amber")
+    eb(s, M, 1.85, "Red Flag Outpost", color="amber")
     H1(s, M, 2.2, 8.5, 1.6, "From $2.16 a night,\nwith three properties.", size=52)
     T(s, M, 3.95, 8, 0.4, "8% for life.  Nights in writing.  Hosted by Red Flag.", size=20, color="amber", bold=True)
     T(s, M, 4.65, 7.2, 1.0, "Send us your listing links. We’ll assess them free and tell you whether they can hit the "
@@ -553,8 +553,8 @@ def build():
     d.pill(s, M, 5.85, 4.6, 0.5, "#FFFFFF", "redflaghomes.in  ·  hello@redflaghomes.in", color="#0B1020", size=11)
     T(s, M, 6.65, 11.8, 0.5, "Figures are illustrative and depend on rate, season, market and your own operating costs. We "
       "guarantee a number of nights, not income. The Nights Promise is subject to its terms. Red Flag hosts and operates "
-      "the stay under a property management agreement; no right to use the Red Flag brand is granted. Red Flag Homes is a "
-      "trading name of Red Flag Media LLC (Missouri).", size=8.5, color="body", leading=1.3)
+      "the stay under a property management agreement; no right to use the Red Flag brand is granted. Red Flag Outpost and "
+      "Red Flag Homes are trading names of Red Flag Media LLC (Missouri).", size=8.5, color="body", leading=1.3)
 
     # 17–19 — FAQ ---------------------------------------------------------------------------------------------------------
     faq = [
