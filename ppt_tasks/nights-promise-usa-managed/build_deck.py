@@ -532,16 +532,17 @@ def build():
     # 15 — How it starts (dark) -------------------------------------------------------------------------------------
     s = d.slide(bg="aurora2")
     eb(s, M, 1.1, "How it starts", color="amber")
-    H1(s, M, 1.45, 11, 0.9, "From first call to live in about five weeks.", size=40)
-    tl = [("Week 1", "Free assessment. We check real demand in your market and agree your floor rate."),
-          ("Week 1", "Management agreement signed. Setup spec issued. W-9 and insurance confirmed."),
-          ("Weeks 2–5", "You complete the spec. We inspect and sign off."),
-          ("Go-live", "Listed on Red Flag’s account, priced, live. The six months begin.")]
+    H1(s, M, 1.45, 11, 0.9, "Four steps. Then your nights start.", size=40)
+    tl = [("1 · You pay", "Pay the $699 onboarding fee to reserve your place."),
+          ("2 · We assess", "We check real demand in your market and agree your floor rate. If your home can’t hit "
+                            "the number, we say so and refund the full $699."),
+          ("3 · Agreement", "Management agreement signed. Setup spec issued. W-9 and insurance confirmed."),
+          ("4 · Live", "Listed on Red Flag’s account as soon as the spec is signed off. The six months begin.")]
     sw = (W - 2 * M - 3 * 0.25) / 4
     for i, (k, v) in enumerate(tl):
         x = M + i * (sw + 0.25)
         d.card(s, x, 2.75, sw, 2.9, fill="#FFFFFF" if i == 3 else "card", glass=i < 3, radius=0.08)
-        d.pill(s, x + 0.3, 3.05, 1.35, 0.32, "coral" if i == 3 else "#FFFFFF", k, color="white" if i == 3 else "#0B1020",
+        d.pill(s, x + 0.3, 3.05, 1.75, 0.32, "coral" if i == 3 else "#FFFFFF", k, color="white" if i == 3 else "#0B1020",
                size=9.5)
         T(s, x + 0.3, 3.65, sw - 0.6, 1.8, v, size=12.5, color="#0B1020" if i == 3 else "body", leading=1.45)
 
@@ -553,8 +554,8 @@ def build():
     eb(s, M, 1.85, "Red Flag Outpost", color="amber")
     H1(s, M, 2.2, 8.5, 1.6, "From $2.16 a night,\nwith three properties.", size=52)
     T(s, M, 3.95, 8, 0.4, "8% for life.  Nights in writing.  Hosted by Red Flag.", size=20, color="amber", bold=True)
-    T(s, M, 4.65, 7.2, 1.0, "Send us your listing links. We’ll assess them free and tell you whether they can hit the "
-      "number — before you pay anything. If they can’t, we’ll say so.", size=14, color="white", leading=1.45)
+    T(s, M, 4.65, 7.2, 1.0, "Pay the $699 onboarding fee and send us your listing links. We assess every home — and if "
+      "yours can’t hit the number, we say so and refund you in full.", size=14, color="white", leading=1.45)
     d.pill(s, M, 5.85, 4.6, 0.5, "#FFFFFF", "redflaghomes.in  ·  hello@redflaghomes.in", color="#0B1020", size=11)
     T(s, M, 6.65, 11.8, 0.5, "Figures are illustrative and depend on rate, season, market and your own operating costs. We "
       "guarantee a number of nights, not income. The Nights Promise is subject to its terms. Red Flag hosts and operates "
@@ -580,7 +581,7 @@ def build():
         ("How do I get paid?", "Twice a month, with a statement showing every booking and every deduction."),
         ("Can I cancel?", "The agreement runs a year and renews on its own. Leave at renewal with 30 days’ notice. Leaving early costs the greater of 3 months’ fees or $297 per property. Confirmed bookings are honored, and the promise lapses."),
         ("What if my market is seasonal?", "We set your number from your market, not a template. A beach property might be promised fewer nights than an urban one. We’d rather promise a number we can hit."),
-        ("What if you turn my property down?", "We’ll tell you why, in writing, and you pay nothing. We’d rather decline than take a fee for nights we can’t deliver."),
+        ("What if you turn my property down?", "We’ll tell you why, in writing, and refund your full $699 onboarding fee. We’d rather decline than keep a fee for nights we can’t deliver."),
         ("Is my income guaranteed?", "No. We guarantee nights, not dollars. What those nights earn depends on your rate, your season and your market."),
     ]
     for page, chunk in enumerate((faq[:7], faq[7:13], faq[13:])):
