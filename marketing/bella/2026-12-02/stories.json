@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-phone-midnight","theme":"blush","kicker":"NIGHT SHIFT","headline":"A host's phone\nat *midnight*","cards":[{"t":"WhatsApp: 4 guests","sub":"\"Sorry to disturb...\""},{"t":"Booking app: 2 messages","sub":"Both say \"urgent\""},{"t":"Mom: \"khana khaya?\"","sub":"The only one you answer"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-ek-word-hosting","theme":"dark","kicker":"EK WORD MEIN","headline":"Hosting ko ek word\nmein *batao*.","body":"Thakaan? Paisa? Mazaa?\nEk word reply karo.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-year-end-rate","theme":"blush","kicker":"BELLA","headline":"New Year ka\n*rate* set kiya?","cards":[{"t":"Bella har raat ka price set karti hai","sub":"Weekends, festivals, demand dekh ke"},{"t":"Calendar bhi block karti hai","sub":"Double-booking nahi hogi"}],"body":"WhatsApp pe aapki AI co-host.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
