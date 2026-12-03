@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-skills","theme":"blush","kicker":"HOST CV","headline":"Skills hosting\n*gave* you","cards":[{"t":"Plumber","sub":"Unpaid, on call"},{"t":"Local tour guide","sub":"\"Best momos nearby?\""},{"t":"Night receptionist","sub":"Shift: whenever they land"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-late-checkin","theme":"dark","kicker":"GINTI KARO","headline":"Is hafte kitne\n*late check-in*?","body":"\"Flight delay ho gayi.\"\nBas number reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-kerala-korea","theme":"blush","kicker":"BELLA","headline":"Guest from Kerala.\nGuest from *Korea*.","cards":[{"t":"Bella replies in their language","sub":"50+ languages, Hinglish too"},{"t":"In about 3 seconds","sub":"24/7, on WhatsApp"}],"body":"Your AI co-host.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
