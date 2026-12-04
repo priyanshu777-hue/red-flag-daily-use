@@ -1,0 +1,10 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"BOOKING NOTE","headline":"\"Family *trip* hai\"","body":"Sunte hi samajh jao.\nPlan kuch aur hai.","swipe":true},
+ {"name":"02-chaar-log","kicker":"#1","headline":"\"Bas *4* log\"","chat":[{"who":"g","text":"Bas hum 4 log hain"},{"who":"me","text":"Perfect, 2 rooms ready hain"}],"reveal":{"label":"ASLI MEIN","text":"Nani bhi aayi. *Pressure cooker* ke saath."},"swipe":true},
+ {"name":"03-bachche","theme":"dark","kicker":"#2","headline":"\"Bachche *shant* hain\"","chat":[{"who":"g","text":"Bachche bilkul shant hain"},{"who":"me","text":"Koi baat nahi ji"}],"reveal":{"label":"ASLI MEIN","text":"Deewar pe *crayon* art."},"swipe":true},
+ {"name":"04-khana","kicker":"#3","headline":"\"Thoda *khana*\"","chat":[{"who":"g","text":"Ghar ka khana bana lein?"},{"who":"me","text":"Kitchen ready hai"}],"reveal":{"label":"ASLI MEIN","text":"*Tadka* ki khushboo, 3 din."},"swipe":true},
+ {"name":"05-tv","theme":"dark","kicker":"#4","headline":"\"Thoda *TV*\"","chat":[{"who":"g","text":"Raat ko thoda TV dekh lenge"},{"who":"me","text":"Haan ji, remote drawer mein"}],"reveal":{"label":"ASLI MEIN","text":"Volume: *poori colony* ke liye."},"swipe":true},
+ {"name":"06-jaldi","kicker":"#5","headline":"\"*Jaldi* niklenge\"","chat":[{"who":"g","text":"Subah jaldi ghoomne niklenge"},{"who":"me","text":"Nice, maps bhej doon?"}],"reveal":{"label":"ASLI MEIN","text":"Nikle *dopahar 1 baje*."},"swipe":true},
+ {"name":"07-photo","theme":"dark","kicker":"#6","headline":"\"Ek *photo* le lo\"","chat":[{"who":"g","text":"Ek group photo le lo please"},{"who":"me","text":"Haan haan, zaroor"}],"reveal":{"label":"ASLI MEIN","text":"*47 photos.* Har angle se."},"swipe":true},
+ {"name":"08-bella","theme":"dark","kicker":"MEET BELLA","headline":"Family trip ho ya solo,\n*Bella* sambhalegi.","body":"WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.\nHinglish aur 50+ languages mein.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}

@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-friday-speedrun","theme":"blush","kicker":"FRIDAY","headline":"Friday turnover,\n*speedrun*","cards":[{"t":"Clean the whole place","sub":"In 2 hours"},{"t":"Restock tea, soap, tissues","sub":"In 20 minutes"},{"t":"Guest: \"we're early!\"","sub":"Of course you are"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-sabse-bada-darr","theme":"dark","kicker":"EK WORD MEIN","headline":"Hosting ka sabse\nbada *darr*?","body":"Review? Damage? Late guest?\nEk word mein reply karo.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-keys-wifi","theme":"blush","kicker":"BELLA","headline":"Keys, wifi, parking.\n*Bella* sends it.","cards":[{"t":"Check-in details, sent","sub":"Before the guest even asks"},{"t":"Follow-up questions","sub":"Answered in about 3 seconds"}],"body":"Your AI co-host on WhatsApp.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
