@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-host-packing","theme":"blush","kicker":"HOST ESSENTIALS","headline":"What hosts keep\nfor *guests*","cards":[{"t":"A spare phone charger","sub":"Every guest forgets one"},{"t":"Extra pillows","sub":"\"Can we get 2 more?\""},{"t":"Patience","sub":"Kept in bulk"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-geyser","theme":"dark","kicker":"GINTI KARO","headline":"Is hafte kitni baar\n*geyser* ka sawaal?","body":"\"Garam paani kab aayega?\"\nBas number reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-weekend-off","theme":"blush","kicker":"BELLA","headline":"Aap aaram karo.\n*Bella* kaam karegi.","cards":[{"t":"Guest ke sawaal","sub":"About 3 seconds mein jawab"},{"t":"Hinglish mein bhi","sub":"Aur 50+ languages mein"}],"body":"WhatsApp pe aapki AI co-host.\n24/7, 0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
