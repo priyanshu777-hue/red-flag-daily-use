@@ -1,0 +1,53 @@
+[
+ {
+  "name": "story-1-by-the-numbers",
+  "theme": "blush",
+  "kicker": "HOST WEEK",
+  "headline": "Hosting, by\nthe *numbers*",
+  "cards": [
+   {
+    "t": "Messages answered: 63",
+    "sub": "12 of them said \"hi\""
+   },
+   {
+    "t": "Hours of sleep: 5",
+    "sub": "Per night, on a good week"
+   },
+   {
+    "t": "\"No problem\" said: 41 times",
+    "sub": "It was a problem 9 times"
+   }
+  ],
+  "cta": "Send to a host friend",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-2-cancel",
+  "theme": "dark",
+  "kicker": "GINTI KARO",
+  "headline": "Kitni bookings\n*cancel* hui?",
+  "body": "Is mahine ki. Last minute wali bhi.\nBas number reply karo.",
+  "cta": "Reply with a number",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-3-commission",
+  "theme": "blush",
+  "kicker": "BELLA",
+  "headline": "*Zero* commission.\nFull co-host.",
+  "cards": [
+   {
+    "t": "Bella takes 0% commission",
+    "sub": "On every booking"
+   },
+   {
+    "t": "Replies to guests 24/7",
+    "sub": "On WhatsApp, in about 3 seconds"
+   }
+  ],
+  "body": "Your AI co-host on WhatsApp.",
+  "bodyAfter": true,
+  "cta": "DM us BELLA",
+  "ctaStyle": "ink"
+ }
+]
