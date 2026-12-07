@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-three-guests","theme":"blush","kicker":"GUEST TYPES","headline":"3 guests every\nhost *meets*","cards":[{"t":"The one who reads nothing","sub":"\"What's the wifi?\" (It's on the door)"},{"t":"The one who reads everything","sub":"And still asks"},{"t":"The one who leaves a note","sub":"You keep it forever"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-guest-gift","theme":"dark","kicker":"EK WORD MEIN","headline":"Guest ne kya\npyaara *chhoda*?","body":"Mithai? Note? Plant?\nEk word mein reply karo.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-rate-guess","theme":"blush","kicker":"BELLA","headline":"Rate set kiya\nya *guess* kiya?","cards":[{"t":"Bella har raat ka rate set karti hai","sub":"Weekend, festival, demand dekh ke"},{"t":"Calendar bhi block","sub":"Double-booking nahi"}],"body":"WhatsApp pe aapki AI co-host.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
