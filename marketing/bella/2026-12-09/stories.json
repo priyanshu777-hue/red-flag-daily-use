@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-borrow-forever","theme":"blush","kicker":"LOST & FOUND","headline":"Things guests\n*borrow* forever","cards":[{"t":"Phone charger","sub":"The good one, obviously"},{"t":"Umbrella","sub":"\"Just till the cab\""},{"t":"One slipper","sub":"Where is the other one?"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-accha-part","theme":"dark","kicker":"EK WORD MEIN","headline":"Hosting ka sabse\n*accha* part?","body":"Log? Kamai? Reviews?\nEk word mein reply karo.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-namaste","theme":"blush","kicker":"BELLA","headline":"Hola. Bonjour.\n*Namaste*.","cards":[{"t":"Bella replies in 50+ languages","sub":"Hinglish too"},{"t":"In about 3 seconds","sub":"24/7, on WhatsApp"}],"body":"Your AI co-host.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
