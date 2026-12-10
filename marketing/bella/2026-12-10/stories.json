@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-before-after","theme":"blush","kicker":"BEFORE / AFTER","headline":"Before vs after\na *guest*","cards":[{"t":"Before: 6 hangers","sub":"After: 2 hangers, 1 sock"},{"t":"Before: full shampoo","sub":"After: suspiciously full. With water."},{"t":"Before: 3 cushions","sub":"After: a fort"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-voice-notes","theme":"dark","kicker":"GINTI KARO","headline":"Ek din mein kitne\n*voice notes*?","body":"Guest ke 2-minute wale bhi gino.\nBas number reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-checkin-bhool","theme":"blush","kicker":"BELLA","headline":"Check-in details\nbhejna *bhool* gaye?","cards":[{"t":"Bella bhejti hai, time pe","sub":"Chaabi, wifi, address"},{"t":"Guest ke sawaal","sub":"About 3 seconds mein jawab"}],"body":"WhatsApp pe aapki AI co-host.\n24/7, 0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
