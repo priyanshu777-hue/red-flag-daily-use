@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-dread-message","theme":"blush","kicker":"HOST FEAR","headline":"Guest messages\nhosts *dread*","cards":[{"t":"\"Small issue...\"","sub":"It is never small"},{"t":"\"Don't panic, but\"","sub":"You are now panicking"},{"t":"\"Is this normal?\" + photo","sub":"It is not normal"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-ok-ji","theme":"dark","kicker":"GINTI KARO","headline":"Aaj kitni baar\n*\"ok ji\"* likha?","body":"\"Haan ji\" bhi count hoga.\nBas number reply karo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-two-apps","theme":"blush","kicker":"BELLA","headline":"Listed on two apps?\n*Bella* keeps track.","cards":[{"t":"Booking comes in","sub":"Bella blocks the calendar"},{"t":"Same dates elsewhere","sub":"No double-bookings"}],"body":"Your AI co-host on WhatsApp.\n0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]

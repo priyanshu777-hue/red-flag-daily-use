@@ -1,0 +1,144 @@
+{
+ "slides": [
+  {
+   "name": "01-cover",
+   "theme": "dark",
+   "kicker": "DECEMBER BOOKING",
+   "headline": "\"Shaadi mein\n*aaye* hain\"",
+   "body": "Shaadi season hai.\nAur booking aapke ghar ki.",
+   "swipe": true
+  },
+  {
+   "name": "02-sone-aayenge",
+   "kicker": "#1",
+   "headline": "\"Bas *sone* aayenge\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Bas raat ko sone aayenge"
+    },
+    {
+     "who": "me",
+     "text": "Perfect, sab ready hai"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "Raat 4 baje aaye. *Dhol* ke saath."
+   },
+   "swipe": true
+  },
+  {
+   "name": "03-mehendi",
+   "theme": "dark",
+   "kicker": "#2",
+   "headline": "\"Mehendi *lagi* hai\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Mehendi wale haath hain, gate khol doge?"
+    },
+    {
+     "who": "me",
+     "text": "Haan ji, aa raha hoon"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "Har *2 ghante* mein."
+   },
+   "swipe": true
+  },
+  {
+   "name": "04-lehenga",
+   "kicker": "#3",
+   "headline": "\"Lehenga *rakh* dein?\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Lehenga hang kar sakte hain?"
+    },
+    {
+     "who": "me",
+     "text": "Haan, wardrobe mein"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "*Teen* lehenge. Ek wardrobe."
+   },
+   "swipe": true
+  },
+  {
+   "name": "05-makeup",
+   "theme": "dark",
+   "kicker": "#4",
+   "headline": "\"Thoda *makeup*\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Thoda makeup ka saamaan hai"
+    },
+    {
+     "who": "me",
+     "text": "Koi baat nahi"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "Dressing table ab *studio* hai."
+   },
+   "swipe": true
+  },
+  {
+   "name": "06-sangeet",
+   "kicker": "#5",
+   "headline": "\"Shor *nahi* hoga\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Bilkul shor nahi karenge, promise"
+    },
+    {
+     "who": "me",
+     "text": "Thank you ji"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "Living room mein *sangeet*."
+   },
+   "swipe": true
+  },
+  {
+   "name": "07-vidaai",
+   "theme": "dark",
+   "kicker": "#6",
+   "headline": "\"*Late* checkout\"",
+   "chat": [
+    {
+     "who": "g",
+     "text": "Checkout thoda late, vidaai hai"
+    },
+    {
+     "who": "me",
+     "text": "Theek hai ji"
+    }
+   ],
+   "reveal": {
+    "label": "ASLI MEIN",
+    "text": "Vidaai 3 baje. Rona *4 baje* tak."
+   },
+   "swipe": true
+  },
+  {
+   "name": "08-bella",
+   "theme": "dark",
+   "kicker": "MEET BELLA",
+   "headline": "Shaadi ke guests?\n*Bella* sambhalegi.",
+   "body": "WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.\nHinglish aur 50+ languages mein.\n0% commission.",
+   "cta": "Comment BELLA",
+   "ctaStyle": "red"
+  }
+ ]
+}
