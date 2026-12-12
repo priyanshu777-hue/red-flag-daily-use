@@ -1,0 +1,53 @@
+[
+ {
+  "name": "story-1-checkin-stages",
+  "theme": "blush",
+  "kicker": "CHECK-IN DAY",
+  "headline": "The 3 stages\nof a *check-in*",
+  "cards": [
+   {
+    "t": "1. \"On our way!\"",
+    "sub": "Two hours ago"
+   },
+   {
+    "t": "2. \"Can't find the gate\"",
+    "sub": "It's the big blue one"
+   },
+   {
+    "t": "3. Silence. Then \"wifi?\"",
+    "sub": "Welcome home"
+   }
+  ],
+  "cta": "Send to a host friend",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-2-weekend-mood",
+  "theme": "dark",
+  "kicker": "EK WORD MEIN",
+  "headline": "Is weekend ka mood,\n*ek word* mein?",
+  "body": "Booked? Khaali? Thaka hua?\nBas ek word reply karo.",
+  "cta": "Reply with one word",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-3-saturday-raat",
+  "theme": "blush",
+  "kicker": "BELLA",
+  "headline": "Saturday raat bhi\n*Bella* online.",
+  "cards": [
+   {
+    "t": "Guest ka sawaal, raat 1 baje",
+    "sub": "About 3 seconds mein jawab"
+   },
+   {
+    "t": "Hinglish ho ya English",
+    "sub": "50+ languages mein"
+   }
+  ],
+  "body": "WhatsApp pe aapki AI co-host.\n24/7, 0% commission.",
+  "bodyAfter": true,
+  "cta": "DM us BELLA",
+  "ctaStyle": "ink"
+ }
+]
