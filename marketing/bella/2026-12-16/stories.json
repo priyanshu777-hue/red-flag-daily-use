@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-guest-emojis","theme":"blush","kicker":"GUEST EMOJIS","headline":"What guest emojis\nreally *mean*","cards":[{"t":"👍","sub":"Didn't read the check-in message"},{"t":"🙏","sub":"A discount request is coming"},{"t":"😊","sub":"They're bringing two more people"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-kaunsa-sheher","theme":"dark","kicker":"EK WORD MEIN","headline":"Aapki property\n*kis sheher* mein?","body":"Goa? Manali? Jaipur?\nBas sheher ka naam bhejo.","cta":"Reply with your city","ctaStyle":"red"},
+ {"name":"story-3-bella-jawab","theme":"blush","kicker":"BELLA","headline":"Guest ka message,\n*Bella* ka jawab","chat":[{"who":"g","text":"Bhaiya check-in kitne baje?"},{"who":"me","text":"Hi! Check-in details abhi bhej rahi hoon 🙂"},{"who":"g","text":"Wah, itni jaldi!"}],"body":"WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
