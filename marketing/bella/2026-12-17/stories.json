@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-winter-texts","theme":"blush","kicker":"WINTER CHECK-INS","headline":"A winter guest's\n*first* texts","cards":[{"t":"\"Is there a heater?\"","sub":"Sent before \"hi\""},{"t":"\"Can we get one more quilt?\"","sub":"At 1 AM"},{"t":"\"Bonfire allowed?\"","sub":"On the balcony. Indoors. Anywhere."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-kitni-degree","theme":"dark","kicker":"SIRF NUMBER","headline":"Aaj aapke shehar\nmein *kitni degree*?","body":"Subah ki thand ka score.\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-quilt-bella","theme":"blush","kicker":"BELLA","headline":"Stay in your quilt.\n*Bella* takes the texts.","chat":[{"who":"g","text":"Hi! What time is check-in?"},{"who":"me","text":"Hi! Sending your check-in details now 🙂"}],"body":"She replies to guests on WhatsApp\nin about 3 seconds, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
