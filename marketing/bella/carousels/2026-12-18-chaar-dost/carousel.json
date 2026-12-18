@@ -1,0 +1,11 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"DOSTON KA TRIP","headline":"\"Bas *chaar*\ndost hain\"","body":"College ka group. Ek weekend.\nAur aapka ghar.","swipe":true},
+ {"name":"02-chaar-log","kicker":"#1","headline":"Bas *chaar* log","chat":[{"who":"g","text":"Hum bas 4 log hain"},{"who":"me","text":"Perfect, 2 rooms ready hain"}],"reveal":{"label":"ASLI MEIN","text":"Aaye *saat*. Teen ruk gaye."},"swipe":true},
+ {"name":"03-shaant","theme":"dark","kicker":"#2","headline":"Shaant *group*","chat":[{"who":"g","text":"Bahut shaant group hai, tension mat lo"},{"who":"me","text":"Thank you ji"}],"reveal":{"label":"ASLI MEIN","text":"*Antakshari* raat 3 baje tak."},"swipe":true},
+ {"name":"04-khana","kicker":"#3","headline":"Khana *bahar*","chat":[{"who":"g","text":"Khana bahar hi khayenge"},{"who":"me","text":"Theek hai, kitchen bhi hai"}],"reveal":{"label":"ASLI MEIN","text":"2 baje kitchen mein *pakode*."},"swipe":true},
+ {"name":"05-gaadi","theme":"dark","kicker":"#4","headline":"Ek *gaadi*","chat":[{"who":"g","text":"Ek gaadi hai, parking hai na?"},{"who":"me","text":"Haan, ek spot hai"}],"reveal":{"label":"ASLI MEIN","text":"*Teen* gaadiyan. Ek spot."},"swipe":true},
+ {"name":"06-trek","kicker":"#5","headline":"Jaldi *so* jayenge","chat":[{"who":"g","text":"Kal trek hai, jaldi so jayenge"},{"who":"me","text":"Great, enjoy karo"}],"reveal":{"label":"ASLI MEIN","text":"Trek *cancel*. Sab 1 baje uthe."},"swipe":true},
+ {"name":"07-split","theme":"dark","kicker":"#6","headline":"Payment *split*","chat":[{"who":"g","text":"Payment split karke bhejenge"},{"who":"me","text":"Sure ji"}],"reveal":{"label":"ASLI MEIN","text":"Paanch UPI. *Teen* pending."},"swipe":true},
+ {"name":"08-checkout","kicker":"#7","headline":"*11 baje* pakka","chat":[{"who":"g","text":"11 baje pakka nikal jayenge"},{"who":"me","text":"Thank you!"}],"reveal":{"label":"ASLI MEIN","text":"11:40. Ek *joota* missing."},"swipe":true},
+ {"name":"09-bella","theme":"dark","kicker":"MEET BELLA","headline":"Saat logon ke sawaal,\n*jawab* Bella ka.","body":"WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.\nHinglish aur 50+ languages mein.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}

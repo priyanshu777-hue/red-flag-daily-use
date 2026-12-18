@@ -1,0 +1,53 @@
+[
+ {
+  "name": "story-1-first-timer",
+  "theme": "blush",
+  "kicker": "SPOT THE SIGNS",
+  "headline": "Your guest is a\n*first-timer* if...",
+  "cards": [
+   {
+    "t": "\"Are towels included?\"",
+    "sub": "Asked twice"
+   },
+   {
+    "t": "\"Reached!\" + a selfie",
+    "sub": "From the doorstep"
+   },
+   {
+    "t": "A handwritten thank-you",
+    "sub": "Keep this one"
+   }
+  ],
+  "cta": "Send to a host friend",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-2-busy-mahina",
+  "theme": "dark",
+  "kicker": "EK WORD MEIN",
+  "headline": "Aapka sabse *busy*\nmahina kaunsa?",
+  "body": "December? Diwali wala?\nBas mahine ka naam bhejo.",
+  "cta": "Reply with a month",
+  "ctaStyle": "red"
+ },
+ {
+  "name": "story-3-weekend-rate",
+  "theme": "blush",
+  "kicker": "BELLA",
+  "headline": "Weekend rate?\n*Bella* sets it.",
+  "cards": [
+   {
+    "t": "Weekends & festivals",
+    "sub": "Priced for the night"
+   },
+   {
+    "t": "A busy week in town",
+    "sub": "Priced for demand"
+   }
+  ],
+  "body": "Nightly prices, set by your\nAI co-host. 0% commission.",
+  "bodyAfter": true,
+  "cta": "DM us BELLA",
+  "ctaStyle": "ink"
+ }
+]
