@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-left-on-seen","theme":"blush","kicker":"HOST BRAIN","headline":"When a guest leaves\nyou on *seen*","cards":[{"t":"Is the booking still on?","sub":"Minute 1"},{"t":"Did they find the place?","sub":"Minute 5"},{"t":"Are they... upset?","sub":"Minute 20. They were driving."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-missed-calls","theme":"dark","kicker":"SIRF NUMBER","headline":"Ek guest se sabse\nzyada *missed calls*?","body":"Record batao.\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-late-flight","theme":"blush","kicker":"BELLA","headline":"Late flight?\n*Bella* has it.","chat":[{"who":"g","text":"Flight's late, landing 11:30 PM. Address?"},{"who":"me","text":"No worries! Check-in details sent 🙂"}],"body":"Your AI co-host on WhatsApp.\nReplies in about 3 seconds.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
