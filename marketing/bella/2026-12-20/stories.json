@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-christmas-guests","theme":"blush","kicker":"CHRISTMAS WEEK","headline":"Christmas guests\n*be like*","cards":[{"t":"\"Can we bring a tree?\"","sub":"It's 7 feet tall"},{"t":"\"Does the oven work?\"","sub":"Plum cake incoming"},{"t":"\"Fairy lights okay?\"","sub":"On every window"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-christmas-booked","theme":"dark","kicker":"EK WORD MEIN","headline":"Christmas week\n*booked* hai?","body":"Full? Aadha? Abhi khaali?\nBas ek word mein batao.","cta":"Reply with one word","ctaStyle":"red"},
+ {"name":"story-3-christmas-chhutti","theme":"blush","kicker":"BELLA","headline":"*Chhutti* lo.\nBella reply karegi.","chat":[{"who":"g","text":"25th ko check-in kitne baje?"},{"who":"me","text":"Merry Christmas! Check-in details bhej diye 🎄"}],"body":"WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
