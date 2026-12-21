@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-hosting-wrapped","theme":"blush","kicker":"YEAR END","headline":"Your hosting year,\n*wrapped*","cards":[{"t":"Top phrase","sub":"\"Running 5 minutes late\""},{"t":"Top emoji","sub":"🙏, right before a discount ask"},{"t":"Top hour","sub":"11:58 PM"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-is-saal-guests","theme":"dark","kicker":"SIRF NUMBER","headline":"Is saal kitne\n*guests* aaye?","body":"Andaaza bhi chalega.\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-resolution","theme":"blush","kicker":"BELLA","headline":"2027 resolution:\n*zero* missed texts.","chat":[{"who":"g","text":"Hi! Is the 31st still available?"},{"who":"me","text":"Hi! Let me check the calendar for you 🙂"}],"body":"Bella replies to guests on WhatsApp\nin about 3 seconds, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
