@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-dream-guest","theme":"blush","kicker":"RARE BUT REAL","headline":"The *dream* guest\nexists","cards":[{"t":"Sends an ETA","sub":"And actually arrives on time"},{"t":"Keys back on the hook","sub":"Right where they found them"},{"t":"Leaves a review","sub":"Without being asked twice"}],"cta":"Tag a host who had one","ctaStyle":"red"},
+ {"name":"story-2-pehli-booking","theme":"dark","kicker":"SIRF SAAL","headline":"Aapki *pehli*\nbooking kab aayi?","body":"Bas saal bhejo.\nDekhte hain sabse purana host kaun.","cta":"Reply with the year","ctaStyle":"red"},
+ {"name":"story-3-day-job","theme":"blush","kicker":"BELLA","headline":"In a meeting?\n*Bella* has the inbox.","chat":[{"who":"g","text":"Hi! Is parking available?"},{"who":"me","text":"Yes! Free parking for one car 🙂"}],"body":"Bella replies to guests on WhatsApp\nin about 3 seconds, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]

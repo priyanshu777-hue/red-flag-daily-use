@@ -1,0 +1,11 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"EVERY HOST KNOWS","headline":"What I typed.\n*What I meant.*","body":"Polite on WhatsApp.\nScreaming on the inside.","swipe":true},
+ {"name":"02-discount","kicker":"#1","headline":"The *discount*","chat":[{"who":"g","text":"Any discount for one night?"},{"who":"me","text":"Let me see what I can do 🙂"}],"reveal":{"label":"WHAT I MEANT","text":"It's already the *lowest* price."},"swipe":true},
+ {"name":"03-early","theme":"dark","kicker":"#2","headline":"The *8 AM* check-in","chat":[{"who":"g","text":"Can we check in at 8 AM?"},{"who":"me","text":"I'll try my best!"}],"reveal":{"label":"WHAT I MEANT","text":"The last guest leaves at *11*."},"swipe":true},
+ {"name":"04-friend","kicker":"#3","headline":"One more *friend*","chat":[{"who":"g","text":"One more friend can stay na?"},{"who":"me","text":"Sure, just send me the name"}],"reveal":{"label":"WHAT I MEANT","text":"That's *three* more now."},"swipe":true},
+ {"name":"05-saw-it-now","theme":"dark","kicker":"#4","headline":"\"Saw it *just now*\"","chat":[{"who":"g","text":"Sorry, saw your message just now"},{"who":"me","text":"No worries at all!"}],"reveal":{"label":"WHAT I MEANT","text":"I sent it *two days* ago."},"swipe":true},
+ {"name":"06-stars","kicker":"#5","headline":"The *5 stars*","chat":[{"who":"g","text":"Will definitely leave 5 stars!"},{"who":"me","text":"Thank you so much 🙏"}],"reveal":{"label":"WHAT I MEANT","text":"Please *actually* do it."},"swipe":true},
+ {"name":"07-late-checkout","theme":"dark","kicker":"#6","headline":"The *1 PM* checkout","chat":[{"who":"g","text":"Can we leave at 1 instead of 11?"},{"who":"me","text":"Let me check and confirm"}],"reveal":{"label":"WHAT I MEANT","text":"Next guest lands at *12*."},"swipe":true},
+ {"name":"08-rules","kicker":"#7","headline":"The *house rules*","chat":[{"who":"g","text":"Didn't see the house rules, sorry"},{"who":"me","text":"No problem, sending again!"}],"reveal":{"label":"WHAT I MEANT","text":"That's the *fourth* time."},"swipe":true},
+ {"name":"09-bella","theme":"dark","kicker":"MEET BELLA","headline":"You stay polite.\n*Bella* stays fast.","body":"Your AI co-host on WhatsApp.\nReplies in about 3 seconds, 24/7.\n50+ languages, Hinglish too.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}
