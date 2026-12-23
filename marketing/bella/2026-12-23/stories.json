@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-know-youre-a-host","theme":"blush","kicker":"HOSTING TOO LONG?","headline":"You know you're\na *host* when…","cards":[{"t":"Your gallery is 80% bedrooms","sub":"Same bed, nine angles"},{"t":"You fold towels into swans","sub":"Nobody asked. You did it anyway."},{"t":"\"Check-out\" slips into normal talk","sub":"Even at your cousin's place"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-kitne-kamre","theme":"dark","kicker":"SIRF NUMBER","headline":"Aapke stay mein\nkitne *kamre*?","body":"Ek room ho ya poora bungalow.\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-gaadi-chala-rahe","theme":"blush","kicker":"BELLA","headline":"Gaadi chala rahe ho?\n*Bella* reply karegi.","chat":[{"who":"g","text":"Check-in kitne baje hai?"},{"who":"me","text":"Hi ji! Check-in 1 baje se hai 🙂"}],"body":"Guests ko WhatsApp pe reply,\nabout 3 seconds mein, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
