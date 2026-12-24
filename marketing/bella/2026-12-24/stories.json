@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-booking-stages","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"The 3 stages of\na *new booking*","cards":[{"t":"Stage 1: Pure joy","sub":"Ka-ching. Screenshot sent to family."},{"t":"Stage 2: Read the dates","sub":"Two nights. Four people. Fine."},{"t":"Stage 3: First message","sub":"\"Hi! Small request…\""}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-ek-booking-messages","theme":"dark","kicker":"SIRF NUMBER","headline":"Ek booking pe\nkitne *messages*?","body":"Pehle \"hi\" se checkout tak.\nAndaaza bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-reply-time","theme":"blush","kicker":"REPLY TIME","headline":"You vs *Bella*","cards":[{"t":"You: 47 minutes","sub":"After the movie ended"},{"t":"Bella: about 3 seconds","sub":"On WhatsApp, 24/7"}],"body":"Your AI co-host. 0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
