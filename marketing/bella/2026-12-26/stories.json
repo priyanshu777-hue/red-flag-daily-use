@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-cancelled-10pm","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"Cancelled at *10 PM*.\nFor tomorrow.","cards":[{"t":"Room: cleaned","sub":"Fresh sheets, done"},{"t":"Groceries: bought","sub":"Milk, bread, eggs"},{"t":"Refund request: received","sub":"\"Sorry, plans changed 🙏\""}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-pahad-beach","theme":"dark","kicker":"EK WORD","headline":"Pahad, beach\nya *sheher*?","body":"Aapka stay kahan hai?\nEk word mein reply karo.","cta":"Reply in one word","ctaStyle":"red"},
+ {"name":"story-3-dinner-plans","theme":"blush","kicker":"BELLA","headline":"Dinner plans?\n*Bella* has the replies.","chat":[{"who":"g","text":"Breakfast place nearby?"},{"who":"me","text":"Yes! Two cafés, 5 min walk 🙂"}],"body":"Bella replies to guests on WhatsApp\nin about 3 seconds, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
