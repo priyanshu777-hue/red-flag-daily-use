@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-on-the-wall","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"It's literally\n*on the wall*","cards":[{"t":"\"What's the wifi password?\"","sub":"Framed. Next to the TV."},{"t":"\"What time is checkout?\"","sub":"Printed. In three rooms."},{"t":"\"Where are the towels?\"","sub":"Cupboard. Says TOWELS."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-kitni-baar-jhaadu","theme":"dark","kicker":"SACH BOLO","headline":"Guest se pehle\nkitni baar *jhaadu*?","body":"Ek baar? Teen baar?\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-family-function","theme":"blush","kicker":"BELLA","headline":"Function mein ho?\n*Bella* reply karegi.","chat":[{"who":"g","text":"Extra bedsheet mil jayegi?"},{"who":"me","text":"Haan ji, almirah mein hai 🙂"}],"body":"Guests ko WhatsApp pe reply,\nabout 3 seconds mein, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
