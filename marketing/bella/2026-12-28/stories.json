@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-except-hosts","theme":"blush","kicker":"NEW YEAR WEEK","headline":"All on holiday.\n*Except* hosts.","cards":[{"t":"Friends: on a beach","sub":"Posting sunsets"},{"t":"Family: at home","sub":"\"Why are you on your phone?\""},{"t":"You: checking the inbox","sub":"Every four minutes"}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-31st-booking","theme":"dark","kicker":"EK WORD","headline":"31st ki booking\n*ho gayi*?","body":"Haan ya na.\nBas ek word bhejo.","cta":"Reply haan or na","ctaStyle":"red"},
+ {"name":"story-3-party-at-12","theme":"blush","kicker":"BELLA","headline":"Party at 12?\n*Bella* keeps replying.","chat":[{"who":"g","text":"Checkout time on the 1st?"},{"who":"me","text":"11 AM. Happy New Year! 🎉"}],"body":"Bella replies to guests on WhatsApp\nin about 3 seconds, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
