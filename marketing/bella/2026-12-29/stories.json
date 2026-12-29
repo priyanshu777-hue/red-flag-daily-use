@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-only-hosts-own","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"Things only\n*hosts* own","cards":[{"t":"A sheet called FINAL_v7","sub":"Bookings. Nobody touch it."},{"t":"Twelve white towels","sub":"And one that's grey now."},{"t":"A cleaner on speed dial","sub":"Saved as \"BHAIYA URGENT\"."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-pehla-upgrade","theme":"dark","kicker":"EK WORD","headline":"2027 mein pehla\n*upgrade* kya?","body":"Naye parde? Smart TV? Sofa?\nEk word reply karo.","cta":"Reply in one word","ctaStyle":"red"},
+ {"name":"story-3-last-guest","theme":"blush","kicker":"BELLA","headline":"Last guest of 2026?\n*Bella* has them.","chat":[{"who":"g","text":"Can we keep our bags till 3?"},{"who":"me","text":"Sure, leave them by the door 🙂"}],"body":"Your AI co-host on WhatsApp.\n24/7, in 50+ languages.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]

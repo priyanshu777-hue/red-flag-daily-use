@@ -1,0 +1,11 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"EVERY HOST KNOWS","headline":"They checked out.\n*Still texting.*","body":"The stay ends at 11.\nThe chat never does.","swipe":true},
+ {"name":"02-sunglasses","kicker":"#1","headline":"The *sunglasses*","chat":[{"who":"g","text":"Did we leave sunglasses there?"},{"who":"me","text":"Checking right now!"}],"reveal":{"label":"PLOT TWIST","text":"They were *on his head*."},"swipe":true},
+ {"name":"03-deposit","theme":"dark","kicker":"#2","headline":"The *deposit*","chat":[{"who":"g","text":"When will the deposit come back?"},{"who":"me","text":"Processing it today 🙂"}],"reveal":{"label":"PLOT TWIST","text":"They left *30 minutes* ago."},"swipe":true},
+ {"name":"04-tiles","kicker":"#3","headline":"The *bathroom tiles*","chat":[{"who":"g","text":"Can you send a pic of the tiles?"},{"who":"me","text":"Haha sure, sending!"}],"reveal":{"label":"PLOT TWIST","text":"They're *redoing* their house."},"swipe":true},
+ {"name":"05-chai","theme":"dark","kicker":"#4","headline":"The *chai*","chat":[{"who":"g","text":"Which tea was in the kitchen?"},{"who":"me","text":"Sending the brand name!"}],"reveal":{"label":"PLOT TWIST","text":"It was *regular* chai."},"swipe":true},
+ {"name":"06-pillow","kicker":"#5","headline":"The *pillow*","chat":[{"who":"g","text":"That pillow? Slept so well!"},{"who":"me","text":"Sending the link 🙂"}],"reveal":{"label":"PLOT TWIST","text":"It's the *cheapest* one there."},"swipe":true},
+ {"name":"07-cab","theme":"dark","kicker":"#6","headline":"The *airport cab*","chat":[{"who":"g","text":"Can you book us an airport cab?"},{"who":"me","text":"Sharing a number now"}],"reveal":{"label":"PLOT TWIST","text":"They're *already* at the airport."},"swipe":true},
+ {"name":"08-next-year","kicker":"#7","headline":"The *same dates*","chat":[{"who":"g","text":"Same dates next year, same price?"},{"who":"me","text":"Let's talk closer to the date!"}],"reveal":{"label":"PLOT TWIST","text":"Next year it's *Diwali* week."},"swipe":true},
+ {"name":"09-bella","theme":"dark","kicker":"MEET BELLA","headline":"Checked out?\n*Bella* still replies.","body":"Your AI co-host on WhatsApp.\nReplies in about 3 seconds, 24/7.\n50+ languages, Hinglish too.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}
