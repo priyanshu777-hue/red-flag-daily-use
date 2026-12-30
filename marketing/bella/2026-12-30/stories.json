@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-explain-the-job","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"Explaining hosting\nto *relatives*","cards":[{"t":"\"I run a homestay.\"","sub":"\"So, a hotel?\""},{"t":"\"I host guests at home.\"","sub":"\"Like a PG?\""},{"t":"\"It's on Airbnb.\"","sub":"\"Air what?\""}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-31st-ki-raat","theme":"dark","kicker":"EK WORD","headline":"31st ki raat\naap *kidhar*?","body":"Ghar pe? Property pe? Party mein?\nEk word reply karo.","cta":"Reply in one word","ctaStyle":"red"},
+ {"name":"story-3-chemist","theme":"blush","kicker":"BELLA","headline":"11 PM headache?\n*Bella* has the answer.","chat":[{"who":"g","text":"Is there a chemist nearby?"},{"who":"me","text":"Yes, 2 min walk, open till 11 🙂"}],"body":"Bella replies to guests on WhatsApp\nin about 3 seconds, any hour.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
