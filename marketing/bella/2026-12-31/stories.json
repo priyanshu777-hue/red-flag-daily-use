@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-nye-hour-by-hour","theme":"blush","kicker":"NEW YEAR'S EVE","headline":"Tonight, hour\nby *hour*","cards":[{"t":"8 PM: \"Can we bring 2 more?\"","sub":"No."},{"t":"11 PM: \"Can we use the terrace?\"","sub":"It's 6 degrees."},{"t":"12:01 AM: \"Happy New Year!\"","sub":"\"Also, the AC remote?\""}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-aaj-raat-kitne","theme":"dark","kicker":"EK NUMBER","headline":"Aaj raat property pe\n*kitne* guests?","body":"Bas ek number bhejo.\nGuess bhi chalega.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-aap-celebrate-karo","theme":"blush","kicker":"BELLA","headline":"Aap celebrate karo.\n*Bella* reply karegi.","chat":[{"who":"g","text":"Kal breakfast milega? 🎉"},{"who":"me","text":"Haan ji, 9 baje se 🙂"}],"body":"Guests ko WhatsApp pe reply,\nabout 3 seconds mein, 24/7.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
