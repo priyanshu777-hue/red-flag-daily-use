@@ -1,0 +1,11 @@
+{"slides":[
+ {"name":"01-cover","theme":"dark","kicker":"1 JANUARY","headline":"Raat ki *party*.\nSubah ka hisaab.","body":"Guest ne jo bola.\nSubah jo mila.","swipe":true},
+ {"name":"02-phuljhadi","kicker":"#1","headline":"Bas ek *phuljhadi*","chat":[{"who":"g","text":"Bas ek phuljhadi jalayenge"},{"who":"me","text":"Dhyan se please 🙂"}],"reveal":{"label":"SUBAH KA HISAAB","text":"Balcony pe *kaale* nishaan."},"swipe":true},
+ {"name":"03-glass","theme":"dark","kicker":"#2","headline":"Glass ka *dhyan*","chat":[{"who":"g","text":"Glass ka pura dhyan rakhenge"},{"who":"me","text":"Thank you ji"}],"reveal":{"label":"SUBAH KA HISAAB","text":"6 ke set mein *4* bache."},"swipe":true},
+ {"name":"04-decoration","kicker":"#3","headline":"Thoda *decoration*","chat":[{"who":"g","text":"Thoda decoration karenge bas"},{"who":"me","text":"Sure, tape mat lagana please"}],"reveal":{"label":"SUBAH KA HISAAB","text":"*Glitter* abhi tak nikal raha hai."},"swipe":true},
+ {"name":"05-ring-light","theme":"dark","kicker":"#4","headline":"Bas kuch *photos*","chat":[{"who":"g","text":"Bas kuch photos lenge"},{"who":"me","text":"Haan ji, zaroor!"}],"reveal":{"label":"SUBAH KA HISAAB","text":"Ring light ne *fuse* uda diya."},"swipe":true},
+ {"name":"06-chairs","kicker":"#5","headline":"Chairs *wapas*","chat":[{"who":"g","text":"Chairs wapas rakh denge"},{"who":"me","text":"Thank you ji 🙂"}],"reveal":{"label":"SUBAH KA HISAAB","text":"Ek chair *gate* ke bahar mili."},"swipe":true},
+ {"name":"07-dhol","theme":"dark","kicker":"#6","headline":"Simple sa *dinner*","chat":[{"who":"g","text":"Bas simple sa dinner hai"},{"who":"me","text":"Enjoy karo ji!"}],"reveal":{"label":"SUBAH KA HISAAB","text":"11:50 pe *dhol* wala aaya."},"swipe":true},
+ {"name":"08-alarm","kicker":"#7","headline":"*Alarm* laga diya","chat":[{"who":"g","text":"10 baje ka alarm laga diya hai"},{"who":"me","text":"Perfect 🙂"}],"reveal":{"label":"SUBAH KA HISAAB","text":"Alarm *12:30* pe band hua."},"swipe":true},
+ {"name":"09-bella","theme":"dark","kicker":"MEET BELLA","headline":"Aap so jao.\n*Bella* jaagti hai.","body":"WhatsApp pe aapki AI co-host.\nAbout 3 seconds mein reply, 24/7.\n50+ languages, Hinglish bhi.\n0% commission.","cta":"Comment BELLA","ctaStyle":"red"}
+]}

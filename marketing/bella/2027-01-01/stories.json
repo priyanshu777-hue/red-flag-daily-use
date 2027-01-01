@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-host-to-do","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"The host's to-do list,\n*honestly*","cards":[{"t":"Fix the bathroom tap","sub":"Since October."},{"t":"Reply to that review","sub":"Drafted. Not sent."},{"t":"Take one day off","sub":"Maybe in 2028."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-sabse-bada-sardard","theme":"dark","kicker":"EK WORD","headline":"Hosting ka sabse\nbada *sar-dard*?","body":"Cleaning? Late guests? Pricing?\nEk word reply karo.","cta":"Reply in one word","ctaStyle":"red"},
+ {"name":"story-3-new-year-same-bella","theme":"blush","kicker":"BELLA","headline":"New year.\n*Same* fast replies.","cards":[{"t":"Replies in about 3 seconds","sub":"On WhatsApp, 24/7"},{"t":"Sets nightly prices","sub":"For weekends, festivals, demand"}],"body":"Your AI co-host. 0% commission.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
