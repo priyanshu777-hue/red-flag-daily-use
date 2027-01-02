@@ -1,0 +1,5 @@
+[
+ {"name":"story-1-words-hosts-dread","theme":"blush","kicker":"EVERY HOST KNOWS","headline":"Texts that start\n*like this*","cards":[{"t":"\"Small issue...\"","sub":"It's never small."},{"t":"\"Don't be angry, but\"","sub":"Already angry."},{"t":"\"Is it okay if...\"","sub":"It's already happening."}],"cta":"Send to a host friend","ctaStyle":"red"},
+ {"name":"story-2-sabse-lamba-message","theme":"dark","kicker":"EK NUMBER","headline":"Sabse lamba\nmessage, kitni *lines*?","body":"5? 20? Poora essay?\nBas number bhejo.","cta":"Reply with a number","ctaStyle":"red"},
+ {"name":"story-3-fifth-time","theme":"blush","kicker":"BELLA","headline":"Same question,\n*fifth* time today?","chat":[{"who":"g","text":"What time is checkout again?"},{"who":"me","text":"11 AM! Enjoy your stay 🙂"}],"body":"Bella answers guests on WhatsApp\nin about 3 seconds, every time.","bodyAfter":true,"cta":"DM us BELLA","ctaStyle":"ink"}
+]
